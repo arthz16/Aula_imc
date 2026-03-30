@@ -1,0 +1,16 @@
+<script>
+    function mostra(frase){
+        document.write(frase + "<br>","<br>")
+    }
+    function calculaIMC(peso, altura){
+        var imc = peso / (altura * altura);
+        return imc;
+    }
+    var peso = 75 
+    var altura = 1.72
+  calculaIMC(peso, altura)
+
+    mostra("Meu imc" + imc);
+    mostra("Ainda estou" + (imc - 18.5) + " Pontos acima do limite da magreza.")
+    
+</script>
